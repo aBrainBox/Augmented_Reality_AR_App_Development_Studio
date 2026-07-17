@@ -379,3 +379,12 @@ img, video, svg {
     box-shadow: 0 6px 20px rgba(0, 210, 255, 0.6);
     color: #fff;
 }
+
+/* Theme Utilities */
+.text-secondary {
+    color: var(--text-secondary) !important;
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
